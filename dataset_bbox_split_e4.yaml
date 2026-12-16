@@ -1,0 +1,9 @@
+path: /home/gibran/Downloads/dataset_bbox_split
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: blue_earth_block
+  1: red_earth_block
+  2: sky_block

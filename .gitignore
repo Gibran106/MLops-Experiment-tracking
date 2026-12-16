@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset
+dataset_bbox/
+dataset_bbox_split/
+dataset_v1/
+*.zip
+
+# MLflow
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
+
+# Training outputs
+runs/
+
+# Model weights
+*.pt
+
+# Temporary files
+.DS_Store
+*.log
